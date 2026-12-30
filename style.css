@@ -1,0 +1,61 @@
+
+:root { --bg:#fbfbf8; --ink:#14170f; --muted:#585d51; --line:#d9dbd2; --accent:#1f5c3f; --band:#163d2b; --bandink:#f1f5ec; }
+:root[data-theme="dark"] { --bg:#101310; --ink:#eceee6; --muted:#a4a99c; --line:#2c312a; --accent:#9bd3ac; --band:#19271e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:"IBM Plex Sans",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; font-size:1.05rem; }
+a { color:inherit; }
+.wrap { width:min(1100px, 100% - 40px); margin-inline:auto; }
+h1,h2,h3,.logo,.big { font-family:"Bricolage Grotesque",system-ui,sans-serif; line-height:1.1; }
+h1 { font-size:clamp(3rem,9vw,6.5rem); font-weight:800; letter-spacing:-.035em; line-height:.95; }
+h2 { font-size:clamp(1.8rem,4vw,2.6rem); font-weight:800; letter-spacing:-.02em; }
+h3 { font-size:1.6rem; font-weight:500; }
+button { font:inherit; color:inherit; background:none; border:0; cursor:pointer; }
+header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; padding-block:20px; border-bottom:1px solid var(--line); }
+.logo { font-weight:800; font-size:1.2rem; text-decoration:none; }
+nav { display:flex; gap:28px; align-items:center; }
+nav a { text-decoration:none; }
+nav a:hover { text-decoration:underline; text-underline-offset:6px; }
+#menuBtn { display:none; }
+section { padding-block:88px; }
+.hero { display:grid; grid-template-columns:1.25fr .75fr; gap:48px; align-items:center; }
+.lead { font-size:1.3rem; color:var(--muted); max-width:30ch; margin-block:28px; }
+.actions { display:flex; gap:24px; align-items:center; flex-wrap:wrap; }
+.btn { display:inline-block; background:var(--accent); color:var(--bg); padding:13px 26px; border-radius:4px; text-decoration:none; font-weight:600; }
+.link { text-underline-offset:6px; font-weight:600; }
+figure img { width:100%; display:block; border-radius:4px; }
+figcaption { font-size:.9rem; color:var(--muted); margin-top:10px; }
+.head { display:flex; justify-content:space-between; align-items:end; flex-wrap:wrap; gap:16px; margin-bottom:32px; }
+.filters { display:flex; gap:20px; }
+.filters button { padding-bottom:4px; border-bottom:2px solid transparent; color:var(--muted); }
+.filters .active { color:var(--ink); border-color:var(--accent); }
+.projects { list-style:none; border-top:2px solid var(--ink); }
+.project { border-bottom:1px solid var(--line); }
+.project[hidden] { display:none; }
+.project a { display:grid; grid-template-columns:110px 1fr 220px; gap:24px; padding-block:30px; text-decoration:none; align-items:baseline; }
+.project a:hover h3, .project a:focus-visible h3 { color:var(--accent); text-decoration:underline; text-underline-offset:6px; }
+.kind,.stack { font-size:.9rem; color:var(--muted); }
+.project p { color:var(--muted); }
+.band { background:var(--band); color:var(--bandink); }
+.split { display:grid; grid-template-columns:1fr 2fr; gap:40px; align-items:start; }
+.big { font-size:clamp(1.6rem,3.4vw,2.4rem); font-weight:500; margin-bottom:28px; }
+.band p { margin-bottom:16px; max-width:58ch; }
+.band dl { margin-top:36px; }
+.row { display:grid; grid-template-columns:150px 1fr; gap:20px; padding-block:16px; border-top:1px solid var(--line); }
+.band .row { border-color:rgba(255,255,255,.2); }
+dt { font-weight:600; }
+form { display:grid; gap:18px; }
+label { display:grid; gap:4px; font-weight:600; font-size:.9rem; }
+input,textarea { font:inherit; color:var(--ink); background:transparent; border:0; border-bottom:2px solid var(--line); padding:8px 0; }
+input:focus,textarea:focus { outline:0; border-color:var(--accent); }
+form .btn { justify-self:start; }
+footer { display:flex; justify-content:space-between; padding-block:28px; border-top:1px solid var(--line); font-size:.9rem; }
+@media (max-width:760px) {
+  #menuBtn { display:block; }
+  nav { display:none; width:100%; flex-direction:column; align-items:flex-start; gap:14px; padding-top:20px; }
+  nav.open { display:flex; }
+  section { padding-block:56px; }
+  .hero,.split { grid-template-columns:1fr; }
+  .project a { grid-template-columns:1fr; gap:6px; }
+  .row { grid-template-columns:1fr; gap:4px; }
+}

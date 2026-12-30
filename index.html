@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap">
+    <a href="#home" class="logo">Your Name</a>
+    <button id="menuBtn" aria-expanded="false">Menu</button>
+    <nav id="menu">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+      <button id="themeBtn">Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="wrap hero">
+      <div>
+        <h1>Hi, I'm<br>SHIRI SHABARI SUDHAN</h1>
+        <p class="lead">I'm a student learning web development by making things: small sites and apps that are easy to use.</p>
+        <p class="actions"><a class="btn" href="#work">See my work</a> <a class="link" href="#contact">Get in touch</a></p>
+      </div>
+      <figure>
+        <img src="photo.jpg" alt="Portrait of Your Name">
+        <figcaption>Based in Your City, India</figcaption>
+      </figure>
+    </section>
+
+    <section id="work" class="wrap">
+      <div class="head">
+        <h2>Things I've built</h2>
+        <div class="filters">
+          <button class="active" data-filter="all">All</button>
+          <button data-filter="web">Websites</button>
+          <button data-filter="app">Apps</button>
+        </div>
+      </div>
+      <ul class="projects">
+<li class="project" data-type="web"><a href="#"><span class="kind">Website</span><div><h3>Business website</h3><p>Services, gallery and an enquiry form for a small shop.</p></div><span class="stack">HTML, CSS, JavaScript</span></a></li>
+<li class="project" data-type="app"><a href="#"><span class="kind">App</span><div><h3>To-do list</h3><p>Add, finish and delete tasks. They stay saved after a refresh.</p></div><span class="stack">JavaScript, localStorage</span></a></li>
+<li class="project" data-type="app"><a href="#"><span class="kind">App</span><div><h3>Weather lookup</h3><p>Type a city name and see the current conditions.</p></div><span class="stack">JavaScript, weather API</span></a></li>
+<li class="project" data-type="web"><a href="#"><span class="kind">Website</span><div><h3>College event page</h3><p>Schedule, countdown and registration details on one page.</p></div><span class="stack">HTML, CSS</span></a></li>
+<li class="project" data-type="app"><a href="#"><span class="kind">App</span><div><h3>Calculator</h3><p>Works with mouse or keyboard and remembers past results.</p></div><span class="stack">JavaScript</span></a></li>
+<li class="project" data-type="web"><a href="#"><span class="kind">Website</span><div><h3>Restaurant menu</h3><p>A menu you can filter, designed for phones first.</p></div><span class="stack">CSS Grid, JavaScript</span></a></li>
+      </ul>
+    </section>
+
+    <section id="about" class="band">
+      <div class="wrap split">
+        <h2>About me</h2>
+        <div>
+          <p class="big">I like the moment when something I wrote finally works on a real screen.</p>
+          <p>Most of what I know comes from building a page, finding what breaks and fixing it. I care about readable code, clear layouts and sites that load quickly on an ordinary phone.</p>
+          <p>I'm looking for an internship or a project where I can learn from other developers.</p>
+          <dl>
+<div class="row"><dt>Languages</dt><dd>HTML, CSS, JavaScript</dd></div>
+<div class="row"><dt>Layout</dt><dd>Flexbox, Grid, responsive design</dd></div>
+<div class="row"><dt>Tools</dt><dd>Git, GitHub, VS Code, DevTools</dd></div>
+<div class="row"><dt>Right now</dt><dd>Practising APIs and async JavaScript</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="wrap split">
+      <h2>Journey</h2>
+      <dl>
+<div class="row"><dt>2026 to now</dt><dd><b>Degree or course name</b><br>College name. Core subjects, plus web projects of my own.</dd></div>
+<div class="row"><dt>2025</dt><dd><b>Started web development</b><br>Built first pages with HTML and CSS, then added JavaScript.</dd></div>
+<div class="row"><dt>Before that</dt><dd><b>Higher secondary</b><br>School name, stream and any achievements.</dd></div>
+      </dl>
+    </section>
+
+    <section id="contact" class="wrap split">
+      <div>
+        <h2>Say hello</h2>
+        <p>Have an internship, a project or some advice? I'd like to hear it.</p>
+      </div>
+      <form id="contactForm">
+        <label>Name<input id="name" required></label>
+        <label>Email<input type="email" id="email" required></label>
+        <label>Message<textarea id="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn">Send message</button>
+        <p id="formNote" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap"><span>© <span id="year"></span> Your Name</span> <a href="#home">Back to top</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
